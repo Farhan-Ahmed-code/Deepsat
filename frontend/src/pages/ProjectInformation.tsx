@@ -4,89 +4,40 @@ import {
   Target,
   AlertTriangle,
   Rocket,
-  Code
+  Code,
+  Satellite
 } from 'lucide-react';
 
 export const ProjectInformation: React.FC = () => {
   return (
     <div className="space-y-6 pb-12">
-      {/* Academic Header */}
+      {/* Professional Platform Header */}
       <div className="bg-white border border-slate-200 rounded-lg p-6">
         <div className="flex flex-wrap gap-2 mb-3">
           <span className="text-xs font-medium px-2.5 py-1 bg-blue-50 text-blue-700 border border-blue-200 rounded">
-            Amity University Uttar Pradesh, Noida
+            AI-Powered Satellite Image Analysis
           </span>
           <span className="text-xs font-medium px-2.5 py-1 bg-slate-100 text-slate-600 border border-slate-200 rounded">
-            Minor Project — ETMN100
+            Deep Learning · Computer Vision
           </span>
           <span className="text-xs font-medium px-2.5 py-1 bg-slate-100 text-slate-600 border border-slate-200 rounded">
-            B.Tech CSE (Data Science) — Semester VII
+            TensorFlow · FastAPI · React
           </span>
         </div>
 
-        <h1 className="text-2xl font-bold text-slate-900 leading-snug">
-          DeepSatVision: AI-Based Land Use Classification from Sentinel-2 Images
-        </h1>
-        <p className="text-sm text-slate-500 mt-2 leading-relaxed max-w-3xl">
-          Submitted in partial fulfillment of the requirements for the award of the degree of
-          Bachelor of Technology in Computer Science and Engineering (Data Science) at
-          Amity School of Engineering and Technology, Amity University Uttar Pradesh.
-        </p>
-      </div>
-
-      {/* People Cards */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-        {/* Student 1 */}
-        <div className="bg-white border border-slate-200 rounded-lg p-5">
-          <div className="flex items-center gap-3 mb-3">
-            <div className="w-10 h-10 rounded-full bg-blue-50 border border-blue-200 flex items-center justify-center text-blue-700 font-bold text-sm">
-              FA
-            </div>
-            <div>
-              <h4 className="text-sm font-semibold text-slate-900">Farhan Ahmed Siddique</h4>
-              <p className="text-xs text-slate-500">Student Researcher</p>
-            </div>
+        <div className="flex items-start gap-3">
+          <div className="w-10 h-10 rounded-lg bg-blue-600 flex items-center justify-center text-white shrink-0 mt-0.5">
+            <Satellite className="w-5 h-5" />
           </div>
-          <div className="pt-3 border-t border-slate-100 space-y-1 text-xs text-slate-600">
-            <div>Programme: B.Tech CSE (Data Science)</div>
-            <div>Semester: VII</div>
-            <div>Focus: Model Architectures & Training</div>
-          </div>
-        </div>
-
-        {/* Student 2 */}
-        <div className="bg-white border border-slate-200 rounded-lg p-5">
-          <div className="flex items-center gap-3 mb-3">
-            <div className="w-10 h-10 rounded-full bg-blue-50 border border-blue-200 flex items-center justify-center text-blue-700 font-bold text-sm">
-              AP
-            </div>
-            <div>
-              <h4 className="text-sm font-semibold text-slate-900">Adesh Pal</h4>
-              <p className="text-xs text-slate-500">Student Researcher</p>
-            </div>
-          </div>
-          <div className="pt-3 border-t border-slate-100 space-y-1 text-xs text-slate-600">
-            <div>Programme: B.Tech CSE (Data Science)</div>
-            <div>Semester: VII</div>
-            <div>Focus: Dataset Profiling & Evaluation</div>
-          </div>
-        </div>
-
-        {/* Faculty Guide */}
-        <div className="bg-white border border-slate-200 rounded-lg p-5">
-          <div className="flex items-center gap-3 mb-3">
-            <div className="w-10 h-10 rounded-full bg-green-50 border border-green-200 flex items-center justify-center text-green-700 font-bold text-sm">
-              AG
-            </div>
-            <div>
-              <h4 className="text-sm font-semibold text-slate-900">Dr Aakanshi Gupta</h4>
-              <p className="text-xs text-green-700 font-medium">Faculty Guide</p>
-            </div>
-          </div>
-          <div className="pt-3 border-t border-slate-100 space-y-1 text-xs text-slate-600">
-            <div>Designation: Assistant Professor-III</div>
-            <div>Dept: Computer Science & Engineering</div>
-            <div>Amity School of Engineering & Technology</div>
+          <div>
+            <h1 className="text-2xl font-bold text-slate-900 leading-snug">
+              About DeepSatVision
+            </h1>
+            <p className="text-sm text-slate-500 mt-1 leading-relaxed max-w-3xl">
+              DeepSatVision is an AI-based satellite image classification platform that automatically
+              identifies land use and land cover categories from Sentinel-2 imagery using deep convolutional
+              neural networks trained from scratch.
+            </p>
           </div>
         </div>
       </div>
@@ -96,12 +47,12 @@ export const ProjectInformation: React.FC = () => {
         <div className="bg-white border border-slate-200 rounded-lg p-5 space-y-3">
           <div className="flex items-center gap-2">
             <BookOpen className="w-4 h-4 text-slate-400" />
-            <h3 className="text-sm font-semibold text-slate-900">Project Abstract</h3>
+            <h3 className="text-sm font-semibold text-slate-900">Platform Abstract</h3>
           </div>
           <p className="text-sm text-slate-600 leading-relaxed text-justify">
             DeepSatVision presents an empirical deep learning computer vision framework for automated
             Land Use and Land Cover (LULC) classification from multi-spectral Sentinel-2 satellite imagery.
-            Utilizing the EuroSAT RGB benchmark dataset (27,000 images, 10 categories), the project
+            Utilizing the EuroSAT RGB benchmark dataset (27,000 images, 10 categories), the platform
             implements and rigorously benchmarks two architectures: a custom Baseline CNN (111.9K parameters)
             and a complete ResNet-18 residual network (11.19M parameters) engineered from scratch in
             TensorFlow/Keras without pretrained ImageNet weights. ResNet-18 achieved 94.04% test accuracy
@@ -113,7 +64,7 @@ export const ProjectInformation: React.FC = () => {
         <div className="bg-white border border-slate-200 rounded-lg p-5 space-y-3">
           <div className="flex items-center gap-2">
             <Target className="w-4 h-4 text-slate-400" />
-            <h3 className="text-sm font-semibold text-slate-900">Problem Statement & Motivation</h3>
+            <h3 className="text-sm font-semibold text-slate-900">Problem Statement &amp; Motivation</h3>
           </div>
           <p className="text-sm text-slate-600 leading-relaxed text-justify">
             Timely, accurate, and scalable monitoring of terrestrial land use is paramount for agricultural
@@ -121,7 +72,7 @@ export const ProjectInformation: React.FC = () => {
             Traditional manual aerial surveys and hand-engineered remote sensing indices are labor-intensive,
             error-prone, and cannot scale across continental satellite swaths. Automated deep learning pipelines
             resolve these limitations, but require rigorous benchmarking to evaluate whether deep residual skip
-            architectures provide tangible accuracy gains on low-resolution 64x64 satellite scenes when
+            architectures provide tangible accuracy gains on low-resolution 64×64 satellite scenes when
             trained from scratch.
           </p>
         </div>
@@ -151,7 +102,7 @@ export const ProjectInformation: React.FC = () => {
             <p className="text-xs text-slate-500">TypeScript + Tailwind CSS</p>
           </div>
           <div className="bg-slate-50 border border-slate-200 rounded-lg p-3">
-            <p className="text-xs text-slate-500 mb-1">Data & Visualization</p>
+            <p className="text-xs text-slate-500 mb-1">Data &amp; Visualization</p>
             <p className="text-sm font-semibold text-slate-900">NumPy + Recharts</p>
             <p className="text-xs text-slate-500">Pandas, Matplotlib, Scikit-Learn</p>
           </div>
@@ -162,7 +113,7 @@ export const ProjectInformation: React.FC = () => {
       <div className="bg-white border border-slate-200 rounded-lg p-5 space-y-3">
         <div className="flex items-center gap-2">
           <AlertTriangle className="w-4 h-4 text-amber-500" />
-          <h3 className="text-sm font-semibold text-slate-900">Current Project Limitations</h3>
+          <h3 className="text-sm font-semibold text-slate-900">Current Platform Limitations</h3>
         </div>
         <ul className="space-y-2 text-sm text-slate-600">
           <li className="flex items-start gap-2">
@@ -175,7 +126,7 @@ export const ProjectInformation: React.FC = () => {
           <li className="flex items-start gap-2">
             <span className="w-1.5 h-1.5 rounded-full bg-amber-400 shrink-0 mt-2" />
             <span>
-              <strong className="text-slate-800">Single-Tile Classification:</strong> Classifies discrete 64x64 patches
+              <strong className="text-slate-800">Single-Tile Classification:</strong> Classifies discrete 64×64 patches
               rather than performing dense pixel-wise semantic segmentation across continental landscapes.
             </span>
           </li>
@@ -194,22 +145,22 @@ export const ProjectInformation: React.FC = () => {
         <div className="flex items-center justify-between flex-wrap gap-3">
           <div className="flex items-center gap-2">
             <Rocket className="w-4 h-4 text-blue-600" />
-            <h3 className="text-sm font-semibold text-slate-900">Proposed Future Scope (Major Project Roadmap)</h3>
+            <h3 className="text-sm font-semibold text-slate-900">Planned Enhancements</h3>
           </div>
           <span className="text-xs font-medium px-2.5 py-1 bg-white text-blue-700 border border-blue-300 rounded">
-            Future Work — Not Claimed in Minor Project
+            Future Development Roadmap
           </span>
         </div>
 
         <p className="text-sm text-slate-600 leading-relaxed">
-          The following features represent conceptual avenues for expansion in the upcoming B.Tech Major Project
-          and are <strong>explicitly demarcated as future research directions</strong>, not completed minor project achievements:
+          The following features represent conceptual avenues for future expansion and are{' '}
+          <strong>explicitly demarcated as future research directions</strong>, not current platform achievements:
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
           <div className="bg-white border border-blue-200 rounded-lg p-4">
             <h5 className="text-sm font-semibold text-slate-900 mb-1">
-              1. Transfer Learning & Vision Transformers (ViT)
+              1. Transfer Learning &amp; Vision Transformers (ViT)
             </h5>
             <p className="text-xs text-slate-600 leading-relaxed">
               Fine-tuning modern pretrained foundation models (ConvNeXt, EfficientNet-V2, ViT-B/16) to explore
@@ -227,7 +178,7 @@ export const ProjectInformation: React.FC = () => {
           </div>
           <div className="bg-white border border-blue-200 rounded-lg p-4">
             <h5 className="text-sm font-semibold text-slate-900 mb-1">
-              3. Explainable AI (XAI) & Grad-CAM Visualizations
+              3. Explainable AI (XAI) &amp; Grad-CAM Visualizations
             </h5>
             <p className="text-xs text-slate-600 leading-relaxed">
               Integrating Gradient-weighted Class Activation Mapping (Grad-CAM) to generate spatial saliency heatmaps,
@@ -236,7 +187,7 @@ export const ProjectInformation: React.FC = () => {
           </div>
           <div className="bg-white border border-blue-200 rounded-lg p-4">
             <h5 className="text-sm font-semibold text-slate-900 mb-1">
-              4. Full 13-Band Multispectral Fusion & GIS Mapping
+              4. Full 13-Band Multispectral Fusion &amp; GIS Mapping
             </h5>
             <p className="text-xs text-slate-600 leading-relaxed">
               Extending the pipeline to all 13 spectral bands (EuroSATallBands) and integrating with Leaflet/Mapbox GIS

@@ -32,7 +32,7 @@ export const Overview: React.FC<OverviewProps> = ({ setActiveTab }) => {
       <div className="bg-white border border-slate-200 rounded-lg p-6 shadow-sm">
         <div className="max-w-3xl space-y-3">
           <div className="inline-block px-2.5 py-1 rounded bg-blue-50 text-blue-700 text-xs font-medium border border-blue-100">
-            Amity School of Engineering and Technology • Minor Project (ETMN100)
+            AI-Powered Satellite Image Analysis Platform
           </div>
 
           <div>
@@ -45,10 +45,10 @@ export const Overview: React.FC<OverviewProps> = ({ setActiveTab }) => {
           </div>
 
           <p className="text-xs text-slate-600 leading-relaxed">
-            DeepSatVision is an academic deep learning project developed to classify satellite imagery into 
+            DeepSatVision is an AI-based satellite image classification platform that categorises satellite imagery into 
             10 land-use and land-cover (LULC) categories. Using the EuroSAT dataset (27,000 Sentinel-2 RGB images), 
-            we implement and compare a custom Baseline Convolutional Neural Network (CNN) against an 18-layer 
-            Deep Residual Network (ResNet-18) implemented from scratch in TensorFlow/Keras.
+            it implements and compares a custom Baseline Convolutional Neural Network (CNN) against an 18-layer 
+            Deep Residual Network (ResNet-18) built from scratch in TensorFlow/Keras.
           </p>
 
           <div className="flex flex-wrap items-center gap-3 pt-2">
@@ -104,7 +104,7 @@ export const Overview: React.FC<OverviewProps> = ({ setActiveTab }) => {
         <div className="bg-white border border-slate-200 rounded-lg p-5 shadow-sm space-y-3">
           <div className="flex items-center gap-2 text-slate-900 font-semibold text-sm">
             <BookOpen className="w-4 h-4 text-blue-600" />
-            <span>Project Introduction</span>
+            <span>Platform Overview</span>
           </div>
           <p className="text-xs text-slate-600 leading-relaxed text-justify">
             Monitoring Land Use and Land Cover (LULC) is critical for sustainable urban planning, agricultural yield 
@@ -121,7 +121,7 @@ export const Overview: React.FC<OverviewProps> = ({ setActiveTab }) => {
         <div className="bg-white border border-slate-200 rounded-lg p-5 shadow-sm space-y-3">
           <div className="flex items-center gap-2 text-slate-900 font-semibold text-sm">
             <Target className="w-4 h-4 text-blue-600" />
-            <span>Project Objectives</span>
+            <span>Platform Objectives</span>
           </div>
           <ul className="space-y-2 text-xs text-slate-600">
             <li className="flex items-start gap-2">
@@ -201,7 +201,7 @@ export const Overview: React.FC<OverviewProps> = ({ setActiveTab }) => {
       <div className="bg-white border border-slate-200 rounded-lg p-5 shadow-sm space-y-3">
         <div className="flex items-center gap-2 text-slate-900 font-semibold text-sm">
           <GitFork className="w-4 h-4 text-blue-600" />
-          <span>Project Workflow</span>
+          <span>Platform Workflow</span>
         </div>
 
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3 pt-1">

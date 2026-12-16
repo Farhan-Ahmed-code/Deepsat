@@ -23,7 +23,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeTab, setActiveTab }) => {
       case 'methodology':
         return 'Methodology';
       case 'project-info':
-        return 'Project Details';
+        return 'About DeepSatVision';
       default:
         return 'DeepSatVision';
     }
@@ -36,7 +36,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeTab, setActiveTab }) => {
           {getTabTitle()}
         </h2>
         <p className="text-xs text-slate-500">
-          B.Tech Minor Project • Amity University Uttar Pradesh
+          AI-Powered Satellite Image Analysis Platform
         </p>
       </div>
 

@@ -81,8 +81,8 @@ export const App: React.FC = () => {
         {/* Footer */}
         <footer className="border-t border-slate-200 bg-white py-4 px-8 text-center text-xs text-slate-400">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-2 max-w-7xl mx-auto">
-            <span>DeepSatVision &copy; 2026 &mdash; Amity University Uttar Pradesh, Noida</span>
-            <span>Students: Farhan Ahmed Siddique &amp; Adesh Pal &mdash; Guide: Dr Aakanshi Gupta</span>
+            <span>DeepSatVision &copy; 2026 &mdash; AI-Based Satellite Image Analysis Platform</span>
+            <span>Built with TensorFlow &middot; FastAPI &middot; React</span>
           </div>
         </footer>
       </div>

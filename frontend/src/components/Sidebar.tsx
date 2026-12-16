@@ -24,7 +24,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ activeTab, setActiveTab, backe
     { id: 'analytics', label: 'Performance Analysis', icon: LineChart },
     { id: 'classify', label: 'Live Classification', icon: Sparkles, isAction: true },
     { id: 'methodology', label: 'Methodology', icon: GitFork },
-    { id: 'project-info', label: 'Project Details', icon: FileText },
+    { id: 'project-info', label: 'About DeepSatVision', icon: FileText },
   ];
 
   return (
@@ -46,8 +46,8 @@ export const Sidebar: React.FC<SidebarProps> = ({ activeTab, setActiveTab, backe
         </div>
 
         <div className="mt-3 pt-3 border-t border-slate-100 flex items-center justify-between text-[11px] text-slate-500">
-          <span>Amity University</span>
-          <span className="font-medium text-slate-600">ETMN100</span>
+          <span>AI Platform</span>
+          <span className="font-medium text-slate-600">v1.0</span>
         </div>
       </div>
 
@@ -89,7 +89,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ activeTab, setActiveTab, backe
           </span>
         </div>
         <div className="text-[10px] text-slate-400 pt-1">
-          B.Tech CSE (Data Science) • Sem VII
+          AI-Powered Satellite Image Analysis
         </div>
       </div>
     </aside>
